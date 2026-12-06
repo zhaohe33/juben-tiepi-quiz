@@ -1,9 +1,33 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T20:15:57.593Z",
+  "updatedAt": "2026-12-06T07:03:01.651Z",
   "source": "mantledb-shards",
-  "count": 307,
+  "count": 308,
   "submissions": [
+    {
+      "book": "如果长夜无明",
+      "name": "伤寒",
+      "gender": "female",
+      "v": [
+        6,
+        8,
+        4,
+        7,
+        4,
+        3,
+        3,
+        10,
+        3,
+        7,
+        4,
+        9
+      ],
+      "quote": "",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_1xeg24q6apkmxb737m2",
+      "at": "2026-12-06T02:01:45.090Z"
+    },
     {
       "book": "既往",
       "name": "柳沐瑶",
