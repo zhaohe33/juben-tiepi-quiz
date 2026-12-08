@@ -1,9 +1,33 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T01:45:19.587Z",
+  "updatedAt": "2026-12-08T18:01:13.660Z",
   "source": "mantledb-shards",
-  "count": 310,
+  "count": 311,
   "submissions": [
+    {
+      "book": "塑料温室",
+      "name": "崔昭贤",
+      "gender": "female",
+      "v": [
+        10,
+        5,
+        8,
+        9,
+        8,
+        5,
+        5,
+        6,
+        9,
+        6,
+        5,
+        7
+      ],
+      "quote": "",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_btt43tzku6mxe1tl5n",
+      "at": "2026-12-08T02:00:25.332Z"
+    },
     {
       "book": "大宴之上",
       "name": "刘泠雪",
