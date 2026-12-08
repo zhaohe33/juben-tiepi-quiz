@@ -1,9 +1,57 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T07:40:17.784Z",
+  "updatedAt": "2026-12-08T01:45:19.587Z",
   "source": "mantledb-shards",
-  "count": 308,
+  "count": 310,
   "submissions": [
+    {
+      "book": "大宴之上",
+      "name": "刘泠雪",
+      "gender": "female",
+      "v": [
+        7,
+        4,
+        6,
+        9,
+        3,
+        2,
+        3,
+        10,
+        6,
+        10,
+        9,
+        10
+      ],
+      "quote": "",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_q96t0jvrlzkmxdbhigu",
+      "at": "2026-12-07T13:40:17.602Z"
+    },
+    {
+      "book": "草芥",
+      "name": "宴宁",
+      "gender": "female",
+      "v": [
+        9,
+        6,
+        9,
+        5,
+        7,
+        5,
+        6,
+        5,
+        8,
+        6,
+        9,
+        7
+      ],
+      "quote": "",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_llh80gvavomxd80w1a",
+      "at": "2026-12-07T12:03:49.543Z"
+    },
     {
       "book": "如果长夜无明",
       "name": "伤寒",
