@@ -1,9 +1,81 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T22:19:30.298Z",
+  "updatedAt": "2026-12-11T14:43:22.031Z",
   "source": "mantledb-shards",
-  "count": 311,
+  "count": 314,
   "submissions": [
+    {
+      "book": "青白",
+      "name": "白怜",
+      "gender": "male",
+      "v": [
+        8,
+        4,
+        6,
+        8,
+        8,
+        6,
+        4,
+        6,
+        4,
+        8,
+        8,
+        8
+      ],
+      "quote": "你的爱不是月光，是围城。",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_txqx9dowfkmxiavb8v",
+      "at": "2026-12-11T01:21:43.403Z"
+    },
+    {
+      "book": "窃云台",
+      "name": "阿兰珠",
+      "gender": "female",
+      "v": [
+        8,
+        6,
+        7,
+        6,
+        7,
+        5,
+        7,
+        4,
+        7,
+        6,
+        7,
+        6
+      ],
+      "quote": "你可以爱，但你不会因此把方向盘交出去。",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_sxfs0bln73mxi9m6v3",
+      "at": "2026-12-11T01:02:19.585Z"
+    },
+    {
+      "book": "如果长夜无明",
+      "name": "蝴蝶",
+      "gender": "female",
+      "v": [
+        9,
+        7,
+        8,
+        6,
+        8,
+        4,
+        6,
+        4,
+        8,
+        6,
+        5,
+        3
+      ],
+      "quote": "",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_sxfs0bln73mxi9m6v3",
+      "at": "2026-12-11T00:48:24.254Z"
+    },
     {
       "book": "塑料温室",
       "name": "崔昭贤",
