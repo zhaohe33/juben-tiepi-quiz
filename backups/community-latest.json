@@ -1,9 +1,33 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T14:43:22.031Z",
+  "updatedAt": "2026-12-12T09:19:24.589Z",
   "source": "mantledb-shards",
-  "count": 314,
+  "count": 315,
   "submissions": [
+    {
+      "book": "醉凌云",
+      "name": "苏浅语",
+      "gender": "female",
+      "v": [
+        7,
+        7,
+        5,
+        9,
+        6,
+        4,
+        4,
+        7,
+        5,
+        7,
+        8,
+        9
+      ],
+      "quote": "你嘴上不肯输，心里却比谁都怕没有人接住。",
+      "why": "",
+      "risk": "",
+      "visitorId": "v_iat585vdg2mxjdcag2",
+      "at": "2026-12-11T19:20:44.967Z"
+    },
     {
       "book": "青白",
       "name": "白怜",
